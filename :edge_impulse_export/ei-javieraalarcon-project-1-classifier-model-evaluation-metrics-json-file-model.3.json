@@ -1,0 +1,453 @@
+{
+  "version": 6,
+  "validation": {
+    "int8": {
+      "confusion_matrix": [
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          2
+        ]
+      ],
+      "classification_report": {
+        "0": {
+          "precision": 1,
+          "recall": 0.6666666666666666,
+          "f1-score": 0.8,
+          "support": 3
+        },
+        "1": {
+          "precision": 0.5,
+          "recall": 1,
+          "f1-score": 0.6666666666666666,
+          "support": 1
+        },
+        "2": {
+          "precision": 1,
+          "recall": 1,
+          "f1-score": 1,
+          "support": 2
+        },
+        "accuracy": 0.8333333333333334,
+        "macro avg": {
+          "precision": 0.8333333333333334,
+          "recall": 0.8888888888888888,
+          "f1-score": 0.8222222222222223,
+          "support": 6
+        },
+        "weighted avg": {
+          "precision": 0.9166666666666666,
+          "recall": 0.8333333333333334,
+          "f1-score": 0.8444444444444444,
+          "support": 6
+        }
+      },
+      "roc_auc": 1,
+      "loss": 0.26366171116171233,
+      "support": 6,
+      "weighted_average": {
+        "precision": 0.9166666666666666,
+        "recall": 0.8333333333333334,
+        "f1-score": 0.8444444444444444
+      },
+      "subgroup_metrics": {
+        "facetted": null,
+        "per_key": {
+          "class_name": {
+            "per_group": {
+              "Abajo": {
+                "confusion_matrix": [
+                  [
+                    2,
+                    1,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0
+                  ]
+                ],
+                "classification_report": {
+                  "0": {
+                    "precision": 1,
+                    "recall": 0.6666666666666666,
+                    "f1-score": 0.8,
+                    "support": 3
+                  },
+                  "1": {
+                    "precision": 0,
+                    "recall": 0,
+                    "f1-score": 0,
+                    "support": 0
+                  },
+                  "accuracy": 0.6666666666666666,
+                  "macro avg": {
+                    "precision": 0.5,
+                    "recall": 0.3333333333333333,
+                    "f1-score": 0.4,
+                    "support": 3
+                  },
+                  "weighted avg": {
+                    "precision": 1,
+                    "recall": 0.6666666666666666,
+                    "f1-score": 0.8000000000000002,
+                    "support": 3
+                  }
+                },
+                "roc_auc": null,
+                "loss": 0.49956645424714946,
+                "support": 3,
+                "weighted_average": {
+                  "precision": 1,
+                  "recall": 0.6666666666666666,
+                  "f1-score": 0.8000000000000002
+                }
+              },
+              "Arriba": {
+                "confusion_matrix": [
+                  [
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    1,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0
+                  ]
+                ],
+                "classification_report": {
+                  "1": {
+                    "precision": 1,
+                    "recall": 1,
+                    "f1-score": 1,
+                    "support": 1
+                  },
+                  "accuracy": 1,
+                  "macro avg": {
+                    "precision": 1,
+                    "recall": 1,
+                    "f1-score": 1,
+                    "support": 1
+                  },
+                  "weighted avg": {
+                    "precision": 1,
+                    "recall": 1,
+                    "f1-score": 1,
+                    "support": 1
+                  }
+                },
+                "roc_auc": null,
+                "loss": 0.027834798993443988,
+                "support": 1,
+                "weighted_average": {
+                  "precision": 1,
+                  "recall": 1,
+                  "f1-score": 1
+                }
+              },
+              "Reposo": {
+                "confusion_matrix": [
+                  [
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    2
+                  ]
+                ],
+                "classification_report": {
+                  "2": {
+                    "precision": 1,
+                    "recall": 1,
+                    "f1-score": 1,
+                    "support": 2
+                  },
+                  "accuracy": 1,
+                  "macro avg": {
+                    "precision": 1,
+                    "recall": 1,
+                    "f1-score": 1,
+                    "support": 2
+                  },
+                  "weighted avg": {
+                    "precision": 1,
+                    "recall": 1,
+                    "f1-score": 1,
+                    "support": 2
+                  }
+                },
+                "roc_auc": null,
+                "loss": 0.02771805261769087,
+                "support": 2,
+                "weighted_average": {
+                  "precision": 1,
+                  "recall": 1,
+                  "f1-score": 1
+                }
+              }
+            }
+          }
+        }
+      },
+      "class_names": [
+        "Abajo",
+        "Arriba",
+        "Reposo"
+      ]
+    },
+    "float32": {
+      "confusion_matrix": [
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          2
+        ]
+      ],
+      "classification_report": {
+        "0": {
+          "precision": 1,
+          "recall": 0.6666666666666666,
+          "f1-score": 0.8,
+          "support": 3
+        },
+        "1": {
+          "precision": 0.5,
+          "recall": 1,
+          "f1-score": 0.6666666666666666,
+          "support": 1
+        },
+        "2": {
+          "precision": 1,
+          "recall": 1,
+          "f1-score": 1,
+          "support": 2
+        },
+        "accuracy": 0.8333333333333334,
+        "macro avg": {
+          "precision": 0.8333333333333334,
+          "recall": 0.8888888888888888,
+          "f1-score": 0.8222222222222223,
+          "support": 6
+        },
+        "weighted avg": {
+          "precision": 0.9166666666666666,
+          "recall": 0.8333333333333334,
+          "f1-score": 0.8444444444444444,
+          "support": 6
+        }
+      },
+      "roc_auc": 1,
+      "loss": 0.26047140862789836,
+      "support": 6,
+      "weighted_average": {
+        "precision": 0.9166666666666666,
+        "recall": 0.8333333333333334,
+        "f1-score": 0.8444444444444444
+      },
+      "subgroup_metrics": {
+        "facetted": null,
+        "per_key": {
+          "class_name": {
+            "per_group": {
+              "Abajo": {
+                "confusion_matrix": [
+                  [
+                    2,
+                    1,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0
+                  ]
+                ],
+                "classification_report": {
+                  "0": {
+                    "precision": 1,
+                    "recall": 0.6666666666666666,
+                    "f1-score": 0.8,
+                    "support": 3
+                  },
+                  "1": {
+                    "precision": 0,
+                    "recall": 0,
+                    "f1-score": 0,
+                    "support": 0
+                  },
+                  "accuracy": 0.6666666666666666,
+                  "macro avg": {
+                    "precision": 0.5,
+                    "recall": 0.3333333333333333,
+                    "f1-score": 0.4,
+                    "support": 3
+                  },
+                  "weighted avg": {
+                    "precision": 1,
+                    "recall": 0.6666666666666666,
+                    "f1-score": 0.8000000000000002,
+                    "support": 3
+                  }
+                },
+                "roc_auc": null,
+                "loss": 0.4942171567217201,
+                "support": 3,
+                "weighted_average": {
+                  "precision": 1,
+                  "recall": 0.6666666666666666,
+                  "f1-score": 0.8000000000000002
+                }
+              },
+              "Arriba": {
+                "confusion_matrix": [
+                  [
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    1,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0
+                  ]
+                ],
+                "classification_report": {
+                  "1": {
+                    "precision": 1,
+                    "recall": 1,
+                    "f1-score": 1,
+                    "support": 1
+                  },
+                  "accuracy": 1,
+                  "macro avg": {
+                    "precision": 1,
+                    "recall": 1,
+                    "f1-score": 1,
+                    "support": 1
+                  },
+                  "weighted avg": {
+                    "precision": 1,
+                    "recall": 1,
+                    "f1-score": 1,
+                    "support": 1
+                  }
+                },
+                "roc_auc": null,
+                "loss": 0.030922647343061847,
+                "support": 1,
+                "weighted_average": {
+                  "precision": 1,
+                  "recall": 1,
+                  "f1-score": 1
+                }
+              },
+              "Reposo": {
+                "confusion_matrix": [
+                  [
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    2
+                  ]
+                ],
+                "classification_report": {
+                  "2": {
+                    "precision": 1,
+                    "recall": 1,
+                    "f1-score": 1,
+                    "support": 2
+                  },
+                  "accuracy": 1,
+                  "macro avg": {
+                    "precision": 1,
+                    "recall": 1,
+                    "f1-score": 1,
+                    "support": 2
+                  },
+                  "weighted avg": {
+                    "precision": 1,
+                    "recall": 1,
+                    "f1-score": 1,
+                    "support": 2
+                  }
+                },
+                "roc_auc": null,
+                "loss": 0.024627167129584064,
+                "support": 2,
+                "weighted_average": {
+                  "precision": 1,
+                  "recall": 1,
+                  "f1-score": 1
+                }
+              }
+            }
+          }
+        }
+      },
+      "class_names": [
+        "Abajo",
+        "Arriba",
+        "Reposo"
+      ]
+    }
+  }
+}
